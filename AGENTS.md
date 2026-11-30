@@ -52,3 +52,11 @@ Bu uygulama, bir resim stüdyosu / sanat atölyesi için kişisel kullanıma yö
 - Yerel geliştirme sunucusu: `npm run dev`
 - Üretim derlemesi: `npm run build`
 - Netlify CLI ile yerel simülasyon: `npx netlify dev`
+
+---
+
+## 6. Git ve Çift Depo Push Kuralı
+- Bu projede kod güncellendiğinde değişiklikler **her iki GitHub deposuna da** push edilmelidir:
+  - `https://github.com/therkut/instapostcreator.git`
+  - `https://github.com/denizerisir/instaPostCreator.git`
+- Yerel `origin` uzak deposu her iki adrese birden push edecek şekilde yapılandırılmıştır (`git push origin main` her iki repoya da gönderir). Push sonrası her iki deponun da güncellendiği doğrulanmalıdır.
