@@ -46,10 +46,10 @@ export const storage = {
     try {
       const saved = localStorage.getItem(SETTINGS_KEY);
       if (saved) return JSON.parse(saved);
-    } catch {}
+    } catch { }
     return {
       studioName: 'Atölye Kolektif',
-      artistName: 'İbrahim Çam',
+      artistName: 'Deniz ERİŞİR',
       handle: '@resimstudyosu',
       defaultTone: 'atelier',
       signatureText: 'Atölyemizden yeni bir çalışma. Detaylar ve atölye randevusu için biyografideki bağlantıyı ziyaret edebilirsiniz.',
@@ -63,7 +63,7 @@ export const storage = {
 export async function apiRequest<T = any>(endpoint: string, options: RequestInit = {}): Promise<T> {
   const token = storage.getToken();
   const headers = new Headers(options.headers || {});
-  
+
   if (token) {
     headers.set('Authorization', `Bearer ${token}`);
   }
