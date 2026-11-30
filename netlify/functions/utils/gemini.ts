@@ -19,8 +19,15 @@ export interface AnalysisResult {
   };
 }
 
-// Primary model: Gemini 4 Neon, with safe fallbacks
-const MODEL_NAMES = ['gemini-4-neon', 'gemini-2.5-flash', 'gemini-1.5-flash', 'gemini-1.5-pro'];
+// Primary model: Gemini 4 Neon, followed by latest Gemini 3 / 2.5 multimodal models
+const MODEL_NAMES = [
+  'gemini-4-neon',
+  'gemini-3.8-flash',
+  'gemini-3.6-flash',
+  'gemini-2.5-flash',
+  'gemini-2.5-pro',
+  'gemini-2.5-flash-lite',
+];
 
 function normalizeHashtags(raw: unknown, defaults: string[], fallbackPrefix: string): string[] {
   let hashtags = Array.isArray(raw) ? raw : [];
